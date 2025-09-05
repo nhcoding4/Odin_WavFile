@@ -62,6 +62,6 @@ write_file :: proc(
 	if !os.write_entire_file(save_path, buffer[:]) {
 		fmt.eprintfln("Error: Failed to write file to: %v", save_path)
 	} else {
-		fmt.printfln("Successfully wrote file to path: %v", save_path)
+		fmt.printfln("Successfully wrote file to: %v", save_path)
 	}
 }
